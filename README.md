@@ -93,4 +93,5 @@ To add an image to this README.md file, use the following syntax:
 ```markdown
 ![Alt Text](/screen/wallpaper.jpg)
 ```
+![Lab Screenshot](screen/wallpaper.jpg)
 
